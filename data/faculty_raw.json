@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-15T10:55:47.556014Z",
-  "total_faculty": 358,
+  "generated_at": "2026-11-22T11:20:41.500640Z",
+  "total_faculty": 392,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -286,8 +286,7 @@
       "role": "",
       "departments": [
         "Medicine \u2014 Cardiology"
-      ],
-      "pubmed_hint": "including biventricular"
+      ]
     },
     {
       "name": "Faisal F. Syed",
@@ -2177,7 +2176,8 @@
       "role": "Pulm",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/1NO-gAEzLz0kH/bibliography/public"
     },
     {
       "name": "Cameron McKinzie",
@@ -3197,66 +3197,372 @@
       ]
     },
     {
-      "name": "Stefan Hansen",
-      "profile_url": "https://www.med.unc.edu/derm/directory/stefan-hansen-md/",
-      "department": "Dermatology",
+      "name": "Jane Brice",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/jane-brice/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Caitlin Haydek",
-      "profile_url": "https://www.med.unc.edu/derm/directory/caitlin-haydek-md/",
-      "department": "Dermatology",
+      "name": "Judith E. Tintinalli",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/judith-tintinalli/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Diana McShane",
-      "profile_url": "https://www.med.unc.edu/derm/directory/diana-mcshane-md/",
-      "department": "Dermatology",
+      "name": "James L. Larson",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/james-larson/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Dean Morrell",
-      "profile_url": "https://www.med.unc.edu/derm/directory/dean-morrell-md/",
-      "department": "Dermatology",
+      "name": "Smeet Bhimani",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/smeet-bhimani-do/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Elizabeth Nieman",
-      "profile_url": "https://www.med.unc.edu/derm/directory/elizabeth-nieman-md/",
-      "department": "Dermatology",
+      "name": "Kevin Biese",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/kevin-biese/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Jennifer Adair",
-      "profile_url": "https://www.med.unc.edu/derm/directory/jennifer-adair-pa/",
-      "department": "Dermatology",
+      "name": "Nikki Binz",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/nikki-binz/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
       ]
     },
     {
-      "name": "Hyee Jin Ahn",
-      "profile_url": "https://www.med.unc.edu/derm/directory/hyeejin-ahn-pa/",
-      "department": "Dermatology",
+      "name": "Gary Burke",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/gary-burke/",
+      "department": "Emergency Medicine",
       "role": "",
       "departments": [
-        "Dermatology"
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Montika Bush",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/montika-bush/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Martin Casey",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/martin-casey/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Howard Choi",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/howard-choi/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Julianne Cyr",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/julianne-cyr/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Ming Ding",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/ming-ding/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Joseph Grover",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/joseph-grover/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Maglin Halsey-Nichols",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/maglin-halsey-nichols/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Michael Harrigan",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/michael-harrigan/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Mark Hoppens",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/mark-hopper/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Amy Ising",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/amy-ising/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Jonathan Jones",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/jonathan-jones/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "John Kim",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/john-kim-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Mariecely Luciano-Feijoo",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/mariecely-luciano-feijoo-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Daniel Markwalter",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-markwalter-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Samuel McLean",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/samuel-mclean/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Abhi Mehrotra",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/abhi-mehrotra/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Michelle L. Meyer",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/michelle-meyer/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Daniel Migliaccio",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-migliaccio/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Diane L. Miller",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/diane-miller/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Collyn Murray",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/collyn-murray-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Justin Myers",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/justin-myers/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Olga Otter",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/olga-otter/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Mehul D. Patel",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/mehul-patel/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Eugenia B. Quackenbush",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/eugenia-quackenbush/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Matthew Scholer",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/matthew-scholer/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Karen Serrano",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/karen-serrano/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Christina L. Shenvi",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/christina-shenvi/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Benjamin Smith",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/benjamin-smith/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Anna Waller",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/anna-waller/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Meredith Williamson",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/meredith-williamson/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Daniel Willner",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-willner-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "May Yen",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/may-yen/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Andrew W. Godfrey",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/andrew-w-godfrey-md/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
+      ]
+    },
+    {
+      "name": "Jeff Williams",
+      "profile_url": "https://www.med.unc.edu/emergmed/directory/jeff-williams/",
+      "department": "Emergency Medicine",
+      "role": "",
+      "departments": [
+        "Emergency Medicine"
       ]
     }
   ]
