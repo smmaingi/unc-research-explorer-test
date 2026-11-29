@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-22T11:20:41.500640Z",
-  "total_faculty": 392,
+  "generated_at": "2026-11-29T12:20:05.269284Z",
+  "total_faculty": 483,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -2176,8 +2176,7 @@
       "role": "Pulm",
       "departments": [
         "Pediatrics"
-      ],
-      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/1NO-gAEzLz0kH/bibliography/public"
+      ]
     },
     {
       "name": "Cameron McKinzie",
@@ -3197,372 +3196,1193 @@
       ]
     },
     {
-      "name": "Jane Brice",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/jane-brice/",
-      "department": "Emergency Medicine",
+      "name": "Jacob Acton",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/jacob-acton/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Judith E. Tintinalli",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/judith-tintinalli/",
-      "department": "Emergency Medicine",
+      "name": "Benjamin Antonio",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/benjamin-antonio/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "James L. Larson",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/james-larson/",
-      "department": "Emergency Medicine",
+      "name": "Doug Arno",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/charles-doug-arno/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Smeet Bhimani",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/smeet-bhimani-do/",
-      "department": "Emergency Medicine",
+      "name": "Anna Austin",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/anna-austin/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Kevin Biese",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/kevin-biese/",
-      "department": "Emergency Medicine",
+      "name": "Hemanth A. Baboolal",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/hemanth-baboolal/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Nikki Binz",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/nikki-binz/",
-      "department": "Emergency Medicine",
+      "name": "Greg Balfanz",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/greg-balfanz/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Gary Burke",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/gary-burke/",
-      "department": "Emergency Medicine",
+      "name": "Brian Barrick",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/brian-barrick/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Montika Bush",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/montika-bush/",
-      "department": "Emergency Medicine",
+      "name": "Meena Bhatia",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/meena-bhatia/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Martin Casey",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/martin-casey/",
-      "department": "Emergency Medicine",
+      "name": "Amy Bingham",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/amy-bingham/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Howard Choi",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/howard-choi/",
-      "department": "Emergency Medicine",
+      "name": "Samuel Blacker",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/samuel-blacker-2/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
+      ],
+      "pubmed_hint": "Blacker SN"
+    },
+    {
+      "name": "Kenneth Brown Jr",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kenneth-brown/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Julianne Cyr",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/julianne-cyr/",
-      "department": "Emergency Medicine",
+      "name": "Hilary Brownstead",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/hilary-brownstead/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Ming Ding",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/ming-ding/",
-      "department": "Emergency Medicine",
+      "name": "Matthew Buck",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/matthew-buck/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Joseph Grover",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/joseph-grover/",
-      "department": "Emergency Medicine",
+      "name": "Ty Bullard",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/ty-bullard/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Maglin Halsey-Nichols",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/maglin-halsey-nichols/",
-      "department": "Emergency Medicine",
+      "name": "Fei Chen",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/fei-chen/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Michael Harrigan",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/michael-harrigan/",
-      "department": "Emergency Medicine",
+      "name": "Brooke Chidgey",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/brooke-chidgey/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Mark Hoppens",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/mark-hopper/",
-      "department": "Emergency Medicine",
+      "name": "Benjamin Cobb",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/benjamin-cobb/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Amy Ising",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/amy-ising/",
-      "department": "Emergency Medicine",
+      "name": "Kathryn Cobb",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kathryn-cobb/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Jonathan Jones",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/jonathan-jones/",
-      "department": "Emergency Medicine",
+      "name": "John Coleman",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/john-coleman/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "John Kim",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/john-kim-md/",
-      "department": "Emergency Medicine",
+      "name": "Brian Colin",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/brian-colin/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Mariecely Luciano-Feijoo",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/mariecely-luciano-feijoo-md/",
-      "department": "Emergency Medicine",
+      "name": "Arianna Cook",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/arianna-cook-2/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Daniel Markwalter",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-markwalter-md/",
-      "department": "Emergency Medicine",
+      "name": "David Creighton",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/david-creighton/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Samuel McLean",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/samuel-mclean/",
-      "department": "Emergency Medicine",
+      "name": "James Cummings",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/james-cummings/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Abhi Mehrotra",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/abhi-mehrotra/",
-      "department": "Emergency Medicine",
+      "name": "Priscila Da Silva",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/priscila-da-silva/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Michelle L. Meyer",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/michelle-meyer/",
-      "department": "Emergency Medicine",
+      "name": "Kelsey De Silva",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kelsey-de-silva/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Daniel Migliaccio",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-migliaccio/",
-      "department": "Emergency Medicine",
+      "name": "Vishal Dhandha",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/vishal-dhandha/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Diane L. Miller",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/diane-miller/",
-      "department": "Emergency Medicine",
+      "name": "George Dignan",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/george-dignan/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Collyn Murray",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/collyn-murray-md/",
-      "department": "Emergency Medicine",
+      "name": "Alexander Doyal",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/alexander-doyal/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Justin Myers",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/justin-myers/",
-      "department": "Emergency Medicine",
+      "name": "Ezekiel Egan",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/ezekiel-egan/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Olga Otter",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/olga-otter/",
-      "department": "Emergency Medicine",
+      "name": "Cam Enarson",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/cam-enarson/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Mehul D. Patel",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/mehul-patel/",
-      "department": "Emergency Medicine",
+      "name": "Amy Goetzinger",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/amy-goetzinger/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Eugenia B. Quackenbush",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/eugenia-quackenbush/",
-      "department": "Emergency Medicine",
+      "name": "Michael Gonzalez",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/michael-gonzalez/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Matthew Scholer",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/matthew-scholer/",
-      "department": "Emergency Medicine",
+      "name": "Samantha Gottlieb Feuer",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/samantha-gottlieb/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Karen Serrano",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/karen-serrano/",
-      "department": "Emergency Medicine",
+      "name": "Lindsey Gouker",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/lindsey-gouker/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Christina L. Shenvi",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/christina-shenvi/",
-      "department": "Emergency Medicine",
+      "name": "Stuart Grant",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/stuart-grant/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Benjamin Smith",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/benjamin-smith/",
-      "department": "Emergency Medicine",
+      "name": "Craig Grosshuesch",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/20007/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Anna Waller",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/anna-waller/",
-      "department": "Emergency Medicine",
+      "name": "Lauriane Guichard",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/lauriane-guichard/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Meredith Williamson",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/meredith-williamson/",
-      "department": "Emergency Medicine",
+      "name": "David Hardman",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/david-hardman/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Daniel Willner",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/daniel-willner-md/",
-      "department": "Emergency Medicine",
+      "name": "Rebecca Harrell",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/rebecca-harrell/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "May Yen",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/may-yen/",
-      "department": "Emergency Medicine",
+      "name": "Michael Hart",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/william-hart/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Andrew W. Godfrey",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/andrew-w-godfrey-md/",
-      "department": "Emergency Medicine",
+      "name": "John Heath",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/john-heath/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
       ]
     },
     {
-      "name": "Jeff Williams",
-      "profile_url": "https://www.med.unc.edu/emergmed/directory/jeff-williams/",
-      "department": "Emergency Medicine",
+      "name": "Mark Henry",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/mark-henry/",
+      "department": "Anesthesiology",
       "role": "",
       "departments": [
-        "Emergency Medicine"
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Caryn Hertz",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/caryn-hertz/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Christopher Howard",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/christopher-howard/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Rob Isaak",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/robert-isaak/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Dominika James",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/dominika-james/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Hannah Jennings-Davis",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/hannah-jennings-davis/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Samiat Jinadu",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/samiat-jinadu/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "James Jones",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/james-jones/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Maryam Jowza",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/maryam-jowza/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Mia Kang",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/mia-kang/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Sharon Kapeluk",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/sharon-kapeluk/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Drew Karenz",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/drew-karenz/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "James Krakowski",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/james-krakowski/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Russell-John Krom",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/russell-john-rj-krom/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Briel Lee",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/briel-lee/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Marc Levi",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/marc-levi/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Alexander Levine",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/alexander-levine/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Youlei Li",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/youlei-li/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Sarah Linnstaedt",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/sarah-linnstaedt/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "My Liu",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/my-liu/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Andrew Lobonc",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/andrew-lobonc/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Concetta Lupa",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/concetta-lupa/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Herman Luther",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/herman-luther/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Charles MacIntyre",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/charles-macintyre/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Skye Margolies",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/skye-margolies/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Bridget Marroquin",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/bridget-marroquin/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Susan Martinelli",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/susan-martinelli/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Matt Mauck",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/matthew-mauck/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "David Mayer",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/david-mayer/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Madeline McGeagh",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/maddy-mcgeagh/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Christine McKenzie",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/christine-piascik/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Duncan McLean",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/duncan-mclean-2/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Daniel McMillan",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/daniel-mcmillan/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Luke McNulty",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/luke-mcnulty/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Maya Mendelaw",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/maya-mendelaw/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Daniel Morgenstern",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/daniel-morgenstern/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Monika Nanda",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/monika-nanda/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Derek Nelsen",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/derek-nelsen/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Kimberley Nichols",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kimberley-nichols/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Nate Painter",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/nathan-painter/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Jeffrey Park",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/jeffrey-park/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Anthony Passannante",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/anthony-passannante/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Amy Penwarden",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/amy-penwarden/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Janey Phelps",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/janey-phelps/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Irina Phillips",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/irinia-phillips/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Joseph Piscitello",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/joseph-piscitello/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Sara Pittenger",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/sara-pittenger/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Jacqueline Quinn",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/jacqueline-quinn/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Kathryn Ramsdell",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kathryn-ramsdell/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Khadija Razzaq",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/khadija-razzaq/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Karene Ricketts",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/karene-ricketts/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Andres Rojas",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/andres-rojas/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Daniel Rosenkrans",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/daniel-rosenkrans/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Anna Ruskin",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/anna-c-ruskin/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Keith Ruskin",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/keith-ruskin/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Ted Sakai",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/ted-tetsuro-sakai/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Jay Schoenherr",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/jay-schoenherr/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Ric Serrano",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/ric-serrano/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Heather Simon",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/heather-simon/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Joseph Sisk",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/joseph-sisk/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Alan Smeltz",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/alan-smeltz/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Kathleen Smith",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/kathleen-smith/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Brian Specht",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/brian-specht/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Sally Stander",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/sally-stander/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Lacey Straube",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/lacey-straube/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Adam Suchar",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/adam-suchar/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Elisa Takalo",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/elisa-lund/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Emily Teeter",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/emily-teeter/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Amy Thompson",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/amy-thompson/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Bryant Tran",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/bryant-tran/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Uma Vaidyanathan",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/uma-vaidyanathan/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Damon Wallace",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/damon-wallace-2/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Jeffrey Wasserman",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/jeffrey-wasserman/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Robb Wasserman",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/robb-wasserman/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Wade Weigel",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/wade-weigel/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Tracy Wester",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/tracy-wester/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Christopher Whiting",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/christopher-whiting/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Dana Wiener",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/dana-wiener/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "James Williams",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/james-williams/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Michelle Yanik",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/directory/michelle-yanik/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Per Diem",
+      "profile_url": "https://www.med.unc.edu/anesthesiology/our-department/faculty-directory-2/per-diem/",
+      "department": "Anesthesiology",
+      "role": "",
+      "departments": [
+        "Anesthesiology"
+      ]
+    },
+    {
+      "name": "Jiawei Zhou",
+      "profile_url": "https://unclineberger.org/people/jiawei-zhou/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ],
+      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/jiawei.zhou.6/bibliography/public"
+    },
+    {
+      "name": "Daiwei Zhang",
+      "profile_url": "https://unclineberger.org/people/daiwei-david-zhang/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Qi Zhang",
+      "profile_url": "https://unclineberger.org/people/qi-zhang/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Qisheng Zhang",
+      "profile_url": "https://unclineberger.org/people/qisheng-zhang/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Joshua F. Zeidner",
+      "profile_url": "https://unclineberger.org/people/joshua-zeidner/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "David A. Zaharoff",
+      "profile_url": "https://unclineberger.org/people/david-zaharoff/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Melinda S. Yates",
+      "profile_url": "https://unclineberger.org/people/melinda-yates/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Wendell G. Yarbrough",
+      "profile_url": "https://unclineberger.org/people/wendell-yarbrough/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Jie Xu",
+      "profile_url": "https://unclineberger.org/people/jie-xu/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
+      ]
+    },
+    {
+      "name": "Jean L. Wright",
+      "profile_url": "https://unclineberger.org/people/jean-wright/",
+      "department": "Lineberger Comprehensive Cancer Center",
+      "role": "",
+      "departments": [
+        "Lineberger Comprehensive Cancer Center"
       ]
     }
   ]
