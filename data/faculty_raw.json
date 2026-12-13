@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:02:20.344810Z",
-  "total_faculty": 367,
+  "generated_at": "2026-12-13T17:40:22.870856Z",
+  "total_faculty": 358,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -2455,7 +2455,8 @@
       "role": "Hemonc",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "Baskin Miller J"
     },
     {
       "name": "Thomas Alexander",
@@ -2545,8 +2546,7 @@
       "role": "Gi",
       "departments": [
         "Pediatrics"
-      ],
-      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/ajay.gulati.1/bibliography/43837252/public"
+      ]
     },
     {
       "name": "Matthew Egberg",
@@ -2708,8 +2708,7 @@
       "role": "Npm Clin Fac",
       "departments": [
         "Pediatrics"
-      ],
-      "pubmed_hint": "Laughon m"
+      ]
     },
     {
       "name": "Wesley Jackson",
@@ -3105,7 +3104,8 @@
       "role": "Ai",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "michelle l hernandez"
     },
     {
       "name": "Allison Burbank",
@@ -3198,8 +3198,8 @@
       ]
     },
     {
-      "name": "Rami Al-Rohil",
-      "profile_url": "https://www.med.unc.edu/derm/directory/rami-al-rohil-mbbs/",
+      "name": "Stefan Hansen",
+      "profile_url": "https://www.med.unc.edu/derm/directory/stefan-hansen-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3207,8 +3207,8 @@
       ]
     },
     {
-      "name": "Donna Culton",
-      "profile_url": "https://www.med.unc.edu/derm/directory/donna-culton-md-phd/",
+      "name": "Caitlin Haydek",
+      "profile_url": "https://www.med.unc.edu/derm/directory/caitlin-haydek-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3216,8 +3216,8 @@
       ]
     },
     {
-      "name": "Karishma Desai",
-      "profile_url": "https://www.med.unc.edu/derm/directory/karishma-desai/",
+      "name": "Diana McShane",
+      "profile_url": "https://www.med.unc.edu/derm/directory/diana-mcshane-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3225,8 +3225,8 @@
       ]
     },
     {
-      "name": "Jayson Miedema",
-      "profile_url": "https://www.med.unc.edu/derm/directory/jayson-miedema-md/",
+      "name": "Dean Morrell",
+      "profile_url": "https://www.med.unc.edu/derm/directory/dean-morrell-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3234,8 +3234,8 @@
       ]
     },
     {
-      "name": "Kimberly Cheek",
-      "profile_url": "https://www.med.unc.edu/derm/directory/kimberly-cheek/",
+      "name": "Elizabeth Nieman",
+      "profile_url": "https://www.med.unc.edu/derm/directory/elizabeth-nieman-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3243,8 +3243,8 @@
       ]
     },
     {
-      "name": "Greg Sturtz",
-      "profile_url": "https://www.med.unc.edu/derm/directory/greg-sturtz/",
+      "name": "Jennifer Adair",
+      "profile_url": "https://www.med.unc.edu/derm/directory/jennifer-adair-pa/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3252,94 +3252,12 @@
       ]
     },
     {
-      "name": "Jiawei Zhou",
-      "profile_url": "https://unclineberger.org/people/jiawei-zhou/",
-      "department": "Lineberger Comprehensive Cancer Center",
+      "name": "Hyee Jin Ahn",
+      "profile_url": "https://www.med.unc.edu/derm/directory/hyeejin-ahn-pa/",
+      "department": "Dermatology",
       "role": "",
       "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ],
-      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/jiawei.zhou.6/bibliography/public"
-    },
-    {
-      "name": "Daiwei Zhang",
-      "profile_url": "https://unclineberger.org/people/daiwei-david-zhang/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Qi Zhang",
-      "profile_url": "https://unclineberger.org/people/qi-zhang/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Qisheng Zhang",
-      "profile_url": "https://unclineberger.org/people/qisheng-zhang/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Joshua F. Zeidner",
-      "profile_url": "https://unclineberger.org/people/joshua-zeidner/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "David A. Zaharoff",
-      "profile_url": "https://unclineberger.org/people/david-zaharoff/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Melinda S. Yates",
-      "profile_url": "https://unclineberger.org/people/melinda-yates/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Wendell G. Yarbrough",
-      "profile_url": "https://unclineberger.org/people/wendell-yarbrough/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Jie Xu",
-      "profile_url": "https://unclineberger.org/people/jie-xu/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
-      ]
-    },
-    {
-      "name": "Jean L. Wright",
-      "profile_url": "https://unclineberger.org/people/jean-wright/",
-      "department": "Lineberger Comprehensive Cancer Center",
-      "role": "",
-      "departments": [
-        "Lineberger Comprehensive Cancer Center"
+        "Dermatology"
       ]
     }
   ]
