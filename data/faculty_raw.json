@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:40:22.870856Z",
-  "total_faculty": 358,
+  "generated_at": "2026-12-20T09:43:57.759420Z",
+  "total_faculty": 359,
   "departments": [
     "Medicine \u2014 Cardiology",
     "Medicine \u2014 Endocrinology & Metabolism",
@@ -511,6 +511,24 @@
       "role": "",
       "departments": [
         "Medicine \u2014 Cardiology"
+      ]
+    },
+    {
+      "name": "Alok Upadhyay",
+      "profile_url": "https://www.med.unc.edu/pediatrics/people/alok-upadhyay-phd/",
+      "department": "Pediatrics",
+      "role": "Gene",
+      "departments": [
+        "Pediatrics"
+      ]
+    },
+    {
+      "name": "Janelle Shumate",
+      "profile_url": "https://www.med.unc.edu/pediatrics/people/janelle-shumate-md/",
+      "department": "Pediatrics",
+      "role": "Gpam",
+      "departments": [
+        "Pediatrics"
       ]
     },
     {
@@ -2455,8 +2473,7 @@
       "role": "Hemonc",
       "departments": [
         "Pediatrics"
-      ],
-      "pubmed_hint": "Baskin Miller J"
+      ]
     },
     {
       "name": "Thomas Alexander",
@@ -2663,7 +2680,8 @@
       "role": "Npm",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/wayne.price.1/bibliography/public"
     },
     {
       "name": "Jacquelyn Patterson",
@@ -2816,7 +2834,8 @@
       "role": "Endo",
       "departments": [
         "Pediatrics"
-      ]
+      ],
+      "pubmed_hint": "MYNCBI:https://www.ncbi.nlm.nih.gov/myncbi/rebecca.vitale.1/bibliography/public"
     },
     {
       "name": "Amy Levenson",
@@ -3104,8 +3123,7 @@
       "role": "Ai",
       "departments": [
         "Pediatrics"
-      ],
-      "pubmed_hint": "michelle l hernandez"
+      ]
     },
     {
       "name": "Allison Burbank",
@@ -3198,8 +3216,8 @@
       ]
     },
     {
-      "name": "Stefan Hansen",
-      "profile_url": "https://www.med.unc.edu/derm/directory/stefan-hansen-md/",
+      "name": "Rami Al-Rohil",
+      "profile_url": "https://www.med.unc.edu/derm/directory/rami-al-rohil-mbbs/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3207,8 +3225,8 @@
       ]
     },
     {
-      "name": "Caitlin Haydek",
-      "profile_url": "https://www.med.unc.edu/derm/directory/caitlin-haydek-md/",
+      "name": "Donna Culton",
+      "profile_url": "https://www.med.unc.edu/derm/directory/donna-culton-md-phd/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3216,8 +3234,8 @@
       ]
     },
     {
-      "name": "Diana McShane",
-      "profile_url": "https://www.med.unc.edu/derm/directory/diana-mcshane-md/",
+      "name": "Karishma Desai",
+      "profile_url": "https://www.med.unc.edu/derm/directory/karishma-desai/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3225,8 +3243,8 @@
       ]
     },
     {
-      "name": "Dean Morrell",
-      "profile_url": "https://www.med.unc.edu/derm/directory/dean-morrell-md/",
+      "name": "Jayson Miedema",
+      "profile_url": "https://www.med.unc.edu/derm/directory/jayson-miedema-md/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3234,8 +3252,8 @@
       ]
     },
     {
-      "name": "Elizabeth Nieman",
-      "profile_url": "https://www.med.unc.edu/derm/directory/elizabeth-nieman-md/",
+      "name": "Kimberly Cheek",
+      "profile_url": "https://www.med.unc.edu/derm/directory/kimberly-cheek/",
       "department": "Dermatology",
       "role": "",
       "departments": [
@@ -3243,17 +3261,8 @@
       ]
     },
     {
-      "name": "Jennifer Adair",
-      "profile_url": "https://www.med.unc.edu/derm/directory/jennifer-adair-pa/",
-      "department": "Dermatology",
-      "role": "",
-      "departments": [
-        "Dermatology"
-      ]
-    },
-    {
-      "name": "Hyee Jin Ahn",
-      "profile_url": "https://www.med.unc.edu/derm/directory/hyeejin-ahn-pa/",
+      "name": "Greg Sturtz",
+      "profile_url": "https://www.med.unc.edu/derm/directory/greg-sturtz/",
       "department": "Dermatology",
       "role": "",
       "departments": [
